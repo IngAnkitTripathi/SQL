@@ -1,4 +1,4 @@
-------------------Practice of SQL -------------
+ ------------------Practice of SQL -------------
 
 ---------------Beginner to Advanced------------------------
 
@@ -108,7 +108,7 @@ group by country
 
 
 -----USE OF HAVING--------------------------------
----CAn be only use with group by -----------
+---Can be only use with group by -----------
 
 
 
