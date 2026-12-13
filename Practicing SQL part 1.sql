@@ -110,9 +110,80 @@ group by country
 -----USE OF HAVING--------------------------------
 ---Can be only use with group by -----------
 
+Select 
+Country, Sum(Score) AS TotalScore
+from customers
+Group by Country
+HAVING SUM(Score) >= 800
+
+------ USE OF WHERE AS WELL 
+
+/*If you want to filter the data before aggregation use where 
+example
+
+select 
+	country , 
+	sum(score)
+
+FROM  customers 
+WHERE  score> 400
+
+Group by  Country
+Having Sum(Score)> 800
+
+otherwise use having */
+
+select 
+	country , 
+	sum(score)
+
+FROM  customers 
+WHERE  score> 400
+
+Group by  Country
+Having Sum(Score)> 800
 
 
+/*
+Question: 
+Find the average score for each country considering only customers with a score not equal to 0
+
+and return only those countries with an average scoore greater than 430
+*/
+
+Select 
+	AVG(Score) As AverageScore, 
+	country
+
+FROM customers
+Where Score != 0 
+
+Group by country
+Having AVG(Score) > 430
+
+-----USE OF DISTINCT-----------
+-----REMOVES duplicates------------
+----Dont use distinct unless necessary , it slows down the query----
+----Expensive operation------
 
 
+Select DISTINCT country from customers 
 
+----top or limit----
+
+Select * from customers
+where 1 = 1
+
+
+Select Top 2 * from customers 
+order by Score ASC
+
+
+select * from Orders
+
+Select Top 2 * 
+from Orders 
+Order by order_date DESC
+
+--------------------------------------------- 1: 23: 16 ----------------
 
